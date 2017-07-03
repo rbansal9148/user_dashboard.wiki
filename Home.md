@@ -5,13 +5,6 @@ It tracks the status of following projects:-
 2. Lab Migration(LM)
 3. Accounting Module (Under development)
 ***
-### Technologies Used
-* Drupal 7
-* php 5.6
-* mySQL
-* Apache2
-* Javascript
-***
 ### Dependencies
 * [Scilab TextBook Companion](https://github.com/FOSSEE/scilab_textbook_companion.git)
 * [Scilab Lab Migration](https://github.com/newage-newton/scilab_lab_migration.git)
